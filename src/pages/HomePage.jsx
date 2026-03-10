@@ -61,7 +61,7 @@ export default function HomePage({ openModal, go }) {
             fontWeight: 400, lineHeight: 1.05, letterSpacing: '-0.02em',
             maxWidth: 900, marginBottom: 32,
           }}>
-            Your website should {' '}<em style={{ fontStyle: 'italic', color: 'var(--ac)' }}>work as hard</em> as
+            Your website should {' '}<em style={{ fontStyle: 'italic', color: 'var(--ac)' }}>work</em> as hard as
             you do.
           </h1>
         </FadeIn>
@@ -91,10 +91,10 @@ export default function HomePage({ openModal, go }) {
         <FadeIn delay={0.45}>
           <div className="stat-bar" style={{ marginTop: 'clamp(60px,8vh,100px)' }}>
             {[
-              { n: '3.2×', l: 'Avg. lead increase' },
-              { n: '96', l: 'Google PageSpeed score' },
+              { n: '100%', l: 'Website Audit Score' },
+              { n: '90+', l: 'Google PageSpeed score' },
               { n: '14', l: 'Day build timeline' },
-              { n: '100%', l: 'Custom coded' },
+              { n: '100%', l: 'Mobile Friendly' },
             ].map((s, i) => (
               <div className="stat" key={i}>
                 <div className="num">{s.n}</div>
@@ -120,7 +120,7 @@ export default function HomePage({ openModal, go }) {
       <section className="sec">
         <FadeIn>
           <div className="sec-label">What We Build</div>
-          <h2 className="sec-h">Websites that work as hard as <em>you do.</em></h2>
+          <h2 className="sec-h">Websites that <em>close deals.</em></h2>
           <p className="sec-d">
             Every site is custom-coded, conversion-engineered, and built on modern
             architecture that ranks — not a template with your logo swapped in.
