@@ -61,8 +61,8 @@ export default function HomePage({ openModal, go }) {
             fontWeight: 400, lineHeight: 1.05, letterSpacing: '-0.02em',
             maxWidth: 900, marginBottom: 32,
           }}>
-            Your website should close before your crew{' '}
-            <em style={{ fontStyle: 'italic', color: 'var(--ac)' }}>arrives.</em>
+            Your website should {' '}<em style={{ fontStyle: 'italic', color: 'var(--ac)' }}>work as hard</em> as
+            you do.
           </h1>
         </FadeIn>
 
